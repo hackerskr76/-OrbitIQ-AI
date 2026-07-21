@@ -1,0 +1,5 @@
+Background and Gravity Assist Technique
+
+In the early years of the space age, scientists recognized that a rare geometric alignment of the outer planets would occur in the late 1970s. This alignment, which occurs only once every 175 years, would make it possible to send a single spacecraft to visit Jupiter, Saturn, Uranus, and Neptune by utilizing gravity assists.
+
+A gravity assist is a technique where a spacecraft uses the gravitational pull and orbital motion of a planet to alter its speed and trajectory. By flying close to a planet, the spacecraft gains velocity from the planet's orbital momentum, allowing it to "slingshot" to the next target. This technique cuts travel time to the outer solar system by years and reduces the amount of propellant the spacecraft must carry. NASA integrated this gravity assist concept into the design of the Voyager program to make the grand tour possible.

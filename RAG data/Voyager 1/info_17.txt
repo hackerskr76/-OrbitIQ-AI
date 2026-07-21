@@ -1,0 +1,5 @@
+Voyager 1's Launch and Trajectory Anomaly
+
+Voyager 1 was launched on September 5, 1977, from Cape Canaveral, Florida, aboard a Titan IIIE-Centaur launch vehicle. Although the launch was ultimately successful, it came very close to failure due to a hardware anomaly during ascent. The Titan booster's LR-91 second stage shut down prematurely, leaving 1,200 pounds (540 kilograms) of propellant unburned. This premature shutdown left the spacecraft short of the velocity needed to enter the correct trajectory.
+
+Fortunately, the Centaur upper stage's on-board computer detected the velocity deficit. The computer ordered the Centaur engine to burn longer than planned, consuming its own fuel reserves to compensate for the booster's short burn. The Centaur stage successfully delivered the additional velocity required, placing Voyager 1 on its trajectory to Jupiter. This event demonstrated the benefit of autonomous guidance systems in early deep space flight.
